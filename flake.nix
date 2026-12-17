@@ -498,11 +498,11 @@
             (import ./machines/vps1/hardware-configuration.nix)
             (import ./machines/vps1/networking.nix)
 
-            ({ config, lib, ... }: import ./wireguard-to-vps.nix {
+            ({ config, lib, pkgs, ... }: import ./wireguard-to-vps.nix {
               privateKeyFile = config.age.secrets.wg-key.path;
               wgNetwork = import ./wg-network.nix;
               hostName = config.networking.hostName;
-              inherit lib;
+              inherit lib pkgs;
             })
 
             (harvest-admin-app.nixosModules.shop-app-services {
@@ -1018,11 +1018,11 @@
 
             harvest-admin-app.nixosModules.admin-app-services
 
-            ({ config, lib, ... }: import ./wireguard-to-vps.nix {
+            ({ config, lib, pkgs, ... }: import ./wireguard-to-vps.nix {
               privateKeyFile = config.age.secrets.wg-key.path;
               wgNetwork = import ./wg-network.nix;
               hostName = config.networking.hostName;
-              inherit lib;
+              inherit lib pkgs;
             })
 
             agenix.nixosModules.age
@@ -1513,7 +1513,7 @@
             windowManager
             graphicalPkgs
 
-            ({ config, lib, ... }: import ./wireguard-to-vps.nix {
+            ({ config, lib, pkgs, ... }: import ./wireguard-to-vps.nix {
               privateKeyFile = config.age.secrets.wg-key.path;
               wgNetwork = import ./wg-network.nix;
               hostName = config.networking.hostName;
@@ -1655,11 +1655,11 @@
               };
             })
 
-            ({ config, lib, ... }: import ./wireguard-to-vps.nix {
+            ({ config, lib, pkgs, ... }: import ./wireguard-to-vps.nix {
               privateKeyFile = config.age.secrets.wg-key.path;
               wgNetwork = import ./wg-network.nix;
               hostName = config.networking.hostName;
-              inherit lib;
+              inherit lib pkgs;
             })
 
             agenix.nixosModules.age
