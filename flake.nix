@@ -659,6 +659,19 @@
                   serverAliases = ["www.admin.terratactile.farm"];
                   basicAuthFile = config.age.secrets.farmtime-basic-auth.path;
                 };
+                "admin-dev.terratactile.farm" = {
+                  enableACME = true;
+                  forceSSL = true;
+                  locations."/" = {
+                    proxyPass = "http://10.100.0.4:5000";
+                    proxyWebsockets = true;
+                    extraConfig = ''
+                      proxy_set_header Sec-WebSocket-Extensions "";
+                    '';
+                  };
+                  serverAliases = ["www.admin-dev.terratactile.farm"];
+                  basicAuthFile = config.age.secrets.farmtime-basic-auth.path;
+                };
                 "chirpstack.terratactile.farm" = {
                   enableACME = true;
                   forceSSL = true;
