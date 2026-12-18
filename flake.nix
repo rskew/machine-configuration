@@ -12,6 +12,7 @@
     musnix  = { url = "github:musnix/musnix"; };
     autofarm.url = "github:rskew/autofarm";
     autofarm2.url = "git+ssh://git@github.com/rskew/autofarm2.git";
+    gardenos.url = "git+ssh://git@github.com/rskew/gardenos.git";
   };
   outputs =
     { self,
@@ -26,6 +27,7 @@
       musnix,
       autofarm,
       autofarm2,
+      gardenos,
     }:
     let
       pkgs = import nixpkgs {
@@ -1524,6 +1526,21 @@
             ({...}: {
               age.secrets.wg-key.file = ./secrets/peanut-butter-toast-wg-key.age;
               age.identityPaths = [ "/home/rowan/.ssh/id_to_deploy_to_servers1" ];
+            })
+
+            gardenos.nixosModules.default
+            ({...}: {
+              services.gardenos-hub = {
+                enable = true;
+                follow = "gardenos";
+                home = "gardenos";                     # whose owner is the hub's first, by gardenos-hub-link
+                host = "gardenos.rowanskewes.com";     # the public name: passkeys are made for it
+                # Localhost, and the dev box's end of the tunnel to the VPS (docs/vps.md).
+                listenAddresses = [ "127.0.0.1" "10.100.0.4" ];
+                trustedProxies = [ "10.100.0.1" ];     # the VPS, for members' addresses in rate limits
+              };
+              # The owner's own network: the hub's port open on the tunnel alone.
+              networking.firewall.interfaces.wg0.allowedTCPPorts = [ 4000 ];
             })
 
             kmonad.nixosModules.default

@@ -115,6 +115,25 @@
         "type": "github"
       }
     },
+    "gardenos": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_3",
+        "roadmap-dfs": "roadmap-dfs"
+      },
+      "locked": {
+        "lastModified": 1797599275,
+        "narHash": "sha256-QrbU11V3jRJOgieHg1wLCpB8mIlQv2rrUtvsvfdD+20=",
+        "ref": "refs/heads/main",
+        "rev": "27fe14cef6b14c114e53e9de0bd80f3c6f55bf88",
+        "revCount": 235,
+        "type": "git",
+        "url": "ssh://git@github.com/rskew/gardenos.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/rskew/gardenos.git"
+      }
+    },
     "gleam-nixpkgs": {
       "locked": {
         "lastModified": 1779693441,
@@ -132,7 +151,7 @@
     },
     "harvest-admin-app": {
       "inputs": {
-        "nixpkgs": "nixpkgs_3",
+        "nixpkgs": "nixpkgs_5",
         "nixpkgs-new": "nixpkgs-new",
         "nixpkgs-old": "nixpkgs-old",
         "spago2nixSource": "spago2nixSource"
@@ -190,7 +209,7 @@
     },
     "keymasq": {
       "inputs": {
-        "nixpkgs": "nixpkgs_4"
+        "nixpkgs": "nixpkgs_6"
       },
       "locked": {
         "lastModified": 1787584048,
@@ -208,7 +227,7 @@
     },
     "kmonad": {
       "inputs": {
-        "nixpkgs": "nixpkgs_5"
+        "nixpkgs": "nixpkgs_7"
       },
       "locked": {
         "dir": "nix",
@@ -244,7 +263,7 @@
     },
     "musnix": {
       "inputs": {
-        "nixpkgs": "nixpkgs_6"
+        "nixpkgs": "nixpkgs_8"
       },
       "locked": {
         "lastModified": 1777848538,
@@ -322,6 +341,38 @@
     },
     "nixpkgs_3": {
       "locked": {
+        "lastModified": 1794890597,
+        "narHash": "sha256-lME2lHoDHAaSHP3/okgiVoJ0icVEvsQH8LeU3We7tcc=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "04906337b6d53e8bb0eaf0470ae9f070a4d4eb55",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_4": {
+      "locked": {
+        "lastModified": 1790689126,
+        "narHash": "sha256-ilerN1WLSvF+HMjziC/Wv99J5y02maDH+6hZPwsORKg=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "b4fd65b198c599cbe814fcb9f42d25d021595ec9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_5": {
+      "locked": {
         "lastModified": 1685620773,
         "narHash": "sha256-iQ+LmporQNdLz8uMJdP62TaAWeLUwl43/MYUBtWqulM=",
         "owner": "NixOS",
@@ -335,7 +386,7 @@
         "type": "indirect"
       }
     },
-    "nixpkgs_4": {
+    "nixpkgs_6": {
       "locked": {
         "lastModified": 1782467914,
         "narHash": "sha256-pGvFkM8N0xEkIIXDe5YYfbEAvHrk4IxBrjB/x8OomhE=",
@@ -351,7 +402,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_5": {
+    "nixpkgs_7": {
       "locked": {
         "lastModified": 1768395095,
         "narHash": "sha256-ZhuYJbwbZT32QA95tSkXd9zXHcdZj90EzHpEXBMabaw=",
@@ -367,7 +418,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_6": {
+    "nixpkgs_8": {
       "locked": {
         "lastModified": 1777268161,
         "narHash": "sha256-bxrdOn8SCOv8tN4JbTF/TXq7kjo9ag4M+C8yzzIRYbE=",
@@ -383,7 +434,7 @@
         "type": "github"
       }
     },
-    "nixpkgs_7": {
+    "nixpkgs_9": {
       "locked": {
         "lastModified": 1796541329,
         "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
@@ -399,18 +450,37 @@
         "type": "github"
       }
     },
+    "roadmap-dfs": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4"
+      },
+      "locked": {
+        "lastModified": 1797499790,
+        "narHash": "sha256-/+lqzAkfJ12ZxdUW+qOeLDKtUi0cWJfNj3ZkaMJ40rE=",
+        "owner": "rskew",
+        "repo": "roadmap-dfs",
+        "rev": "ab6ce6886340f5c4b56cf1ced2f79bbe51a2e90c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rskew",
+        "repo": "roadmap-dfs",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "agenix": "agenix",
         "autofarm": "autofarm",
         "autofarm2": "autofarm2",
+        "gardenos": "gardenos",
         "harvest-admin-app": "harvest-admin-app",
         "harvest-front-page": "harvest-front-page",
         "keymasq": "keymasq",
         "kmonad": "kmonad",
         "meetthecandidatesmtalexander": "meetthecandidatesmtalexander",
         "musnix": "musnix",
-        "nixpkgs": "nixpkgs_7",
+        "nixpkgs": "nixpkgs_9",
         "touch-synth": "touch-synth"
       }
     },
