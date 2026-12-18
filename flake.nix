@@ -783,6 +783,7 @@
                   forceSSL = true;
                   locations."/" = {
                     proxyPass = "http://10.100.0.4:4000";
+                    extraConfig = ''proxy_set_header Authorization "";'';
                   };
                   serverAliases = ["www.gardenos.rowanskewes.com"];
                   basicAuthFile = config.age.secrets.farmtime-basic-auth.path;
