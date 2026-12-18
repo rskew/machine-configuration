@@ -778,6 +778,15 @@
                   serverAliases = ["www.dfs-gardenos.rowanskewes.com"];
                   basicAuthFile = config.age.secrets.farmtime-basic-auth.path;
                 };
+                "gardenos.rowanskewes.com" = {
+                  enableACME = true;
+                  forceSSL = true;
+                  locations."/" = {
+                    proxyPass = "http://10.100.0.4:4000";
+                  };
+                  serverAliases = ["www.gardenos.rowanskewes.com"];
+                  basicAuthFile = config.age.secrets.farmtime-basic-auth.path;
+                };
               };
               services.nginx.recommendedProxySettings = true;
               security.acme.defaults.email = "rowan.skewes@gmail.com";
