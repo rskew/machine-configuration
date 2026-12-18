@@ -504,7 +504,7 @@
               privateKeyFile = config.age.secrets.wg-key.path;
               wgNetwork = import ./wg-network.nix;
               hostName = config.networking.hostName;
-              inherit lib pkgs;
+              inherit lib;
             })
 
             (harvest-admin-app.nixosModules.shop-app-services {
@@ -1024,7 +1024,7 @@
               privateKeyFile = config.age.secrets.wg-key.path;
               wgNetwork = import ./wg-network.nix;
               hostName = config.networking.hostName;
-              inherit lib pkgs;
+              inherit lib;
             })
 
             agenix.nixosModules.age
@@ -1676,7 +1676,7 @@
               privateKeyFile = config.age.secrets.wg-key.path;
               wgNetwork = import ./wg-network.nix;
               hostName = config.networking.hostName;
-              inherit lib pkgs;
+              inherit lib;
             })
 
             agenix.nixosModules.age
