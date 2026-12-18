@@ -157,11 +157,11 @@
         "spago2nixSource": "spago2nixSource"
       },
       "locked": {
-        "lastModified": 1796564025,
-        "narHash": "sha256-VbfriHqUn9C39qr13HFxYoHe0VM5m6dNt0iAIPRLVsY=",
+        "lastModified": 1797170543,
+        "narHash": "sha256-jOhsNUFSkxr1mmhaq1w/LIVCzxGAOh+QbjwF7yUbJPY=",
         "ref": "refs/heads/master",
-        "rev": "dad7a15bbe28a16d26528f52266564bc9961fc84",
-        "revCount": 2538,
+        "rev": "0ca7226850066a675616b925717614250c5fc303",
+        "revCount": 2674,
         "type": "git",
         "url": "ssh://git@github.com/rskew/greengrocer-admin-app.git"
       },
