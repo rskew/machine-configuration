@@ -6,6 +6,7 @@ set -gx VISUAL nvim
 alias rm='rm -i'
 
 alias cat=bat
+abbr ccat '/usr/bin/env cat'
 
 alias sl='sl -l'
 
